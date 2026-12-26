@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="闪回 BOSS 系统升级指引：三步完成 aTrust 安装、登录与渠道版 BOSS 管理后台访问。">
+  <title>闪回 BOSS 系统升级指引</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/guide.css">
+</head>
+<body>
+  <a class="skip-link" href="#guide">跳到操作步骤</a>
+
+  <div class="page">
+    <header class="topbar">
+      <div class="brand-block">
+        <img class="brand-logo" src="assets/shanhs-logo.webp" width="520" height="160" alt="闪回科技">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <div class="title-block">
+          <span class="eyebrow">员工操作指引 · 2026 年 12 月</span>
+          <h1>闪回 BOSS 系统升级指引</h1>
+        </div>
+      </div>
+
+      <div class="topbar-meta" aria-label="指引概览">
+        <span class="meta-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 6v5.5c0 4.8-3.1 8.4-8 9.7-4.9-1.3-8-4.9-8-9.7V6l8-3.2Z"/><path d="m8.6 12.2 2.2 2.2 4.7-5"/></svg>
+          aTrust 安全接入
+        </span>
+        <span class="meta-stat"><strong>3</strong><span>步完成</span></span>
+        <span class="meta-stat"><strong>2</strong><span>种登录方式</span></span>
+      </div>
+    </header>
+
+    <main class="step-grid" id="guide" aria-label="升级操作步骤">
+      <article class="step-card" aria-labelledby="step-1-title">
+        <header class="card-head">
+          <span class="step-index" aria-hidden="true">01</span>
+          <div class="card-heading">
+            <span class="step-tag">安装客户端</span>
+            <h2 id="step-1-title">安装 aTrust 安全客户端</h2>
+          </div>
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v11"/><path d="m7.8 10.2 4.2 4.2 4.2-4.2"/><path d="M4.5 17.5v2.2h15v-2.2"/></svg>
+          </span>
+        </header>
+
+        <p class="lead">打开安装地址，选择与当前设备系统匹配的客户端完成下载安装。</p>
+
+        <div class="visual-panel download-panel">
+          <div class="panel-label">
+            <span>支持的系统</span>
+            <span class="mini-note">4 个版本</span>
+          </div>
+          <div class="browser-frame download-window" aria-label="aTrust 客户端下载页面示意">
+            <div class="browser-top">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-address">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+                atrust.shanhs.com
+              </span>
+              <span class="secure-tag">安全接入</span>
+            </div>
+            <div class="download-body">
+              <div class="download-head">
+                <span class="app-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2.8 20 6v5.5c0 4.8-3.1 8.4-8 9.7-4.9-1.3-8-4.9-8-9.7V6l8-3.2Z"/><path d="m8.7 12.1 2.1 2.1 4.5-4.8"/></svg>
+                </span>
+                <div>
+                  <strong>aTrust 客户端</strong>
+                  <span>选择对应系统的版本进行下载</span>
+                </div>
+              </div>
+              <div class="os-grid" aria-label="支持 Windows、macOS、Android 和 iOS">
+                <div class="os-item">
+                  <span class="os-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M3.5 5.2 10.4 4v7.1H3.5V5.2Z"/><path d="M11.7 3.8 20.5 2.5v8.6h-8.8V3.8Z"/><path d="M3.5 12.3h6.9v7.1L3.5 18v-5.7Z"/><path d="M11.7 12.3h8.8v8.6l-8.8-1.3v-7.3Z"/></svg>
+                  </span>
+                  <span><strong>Windows</strong><small>桌面端</small></span>
+                </div>
+                <div class="os-item">
+                  <span class="os-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="2"/><path d="M2.8 19h18.4"/><path d="M9.2 19v-1.4h5.6V19"/></svg>
+                  </span>
+                  <span><strong>macOS</strong><small>桌面端</small></span>
+                </div>
+                <div class="os-item">
+                  <span class="os-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="6.5" y="3" width="11" height="18" rx="2.5"/><path d="M10.2 6h3.6"/><circle cx="12" cy="17.4" r=".8"/></svg>
+                  </span>
+                  <span><strong>Android</strong><small>移动端</small></span>
+                </div>
+                <div class="os-item">
+                  <span class="os-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="6.5" y="3" width="11" height="18" rx="2.5"/><path d="M10.4 6.2h3.2"/><path d="M11 17.4h2"/></svg>
+                  </span>
+                  <span><strong>iOS</strong><small>移动端</small></span>
+                </div>
+              </div>
+              <div class="browser-caption">
+                <span class="live-dot" aria-hidden="true"></span>
+                同时支持 iOS、Android、macOS、Windows 版本
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="url-box">
+          <div class="url-head">
+            <span>安装地址</span>
+            <span class="official-chip">官方入口</span>
+          </div>
+          <div class="url-row">
+            <code title="https://atrust.shanhs.com/portal/#/down_client_new">https://atrust.shanhs.com/<wbr>portal/#/down_client_new</code>
+            <button class="copy-btn" type="button" data-copy="https://atrust.shanhs.com/portal/#/down_client_new" data-copy-label="安装地址" aria-label="复制 aTrust 安装地址">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              复制
+            </button>
+          </div>
+        </div>
+
+        <div class="card-tip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5"/><path d="M12 7.5h.01"/></svg>
+          <span>请按当前电脑系统选择对应安装包。</span>
+        </div>
+      </article>
+
+      <article class="step-card" aria-labelledby="step-2-title">
+        <header class="card-head">
+          <span class="step-index" aria-hidden="true">02</span>
+          <div class="card-heading">
+            <span class="step-tag">登录客户端</span>
+            <h2 id="step-2-title">登录 aTrust 并保持后台运行</h2>
+          </div>
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><circle cx="12" cy="15.5" r="1.2"/></svg>
+          </span>
+        </header>
+
+        <p class="lead">支持短信、钉钉扫码两种登录方式。登录后，将客户端最小化保持在后台。</p>
+
+        <div class="visual-panel login-panel">
+          <div class="panel-label">
+            <span>登录方式</span>
+            <span class="mini-note">二选一</span>
+          </div>
+          <div class="atrust-frame" aria-label="aTrust 登录与后台运行示意">
+            <div class="atrust-top">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>aTrust 安全客户端</span>
+              <span class="window-status"><i></i>已登录</span>
+            </div>
+            <div class="atrust-body">
+              <div class="mode-grid">
+                <div class="mode-item">
+                  <span class="mode-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.2A1.5 1.5 0 0 1 19 16.7h-7.5L7 20v-3.3H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z"/><path d="M8 9.5h8"/><path d="M8 12.7h5.2"/></svg>
+                  </span>
+                  <span><strong>短信登录</strong><small>手机号 + 验证码</small></span>
+                </div>
+                <div class="mode-item">
+                  <span class="mode-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M4.2 4.2h6v6h-6z"/><path d="M13.8 4.2h6v6h-6z"/><path d="M4.2 13.8h6v6h-6z"/><path d="M14 14h2.2v2.2H14z"/><path d="M17.6 14H20v2.2h-2.4z"/><path d="M14 17.6h2.2V20H14z"/><path d="M17.6 17.6H20V20h-2.4z"/></svg>
+                  </span>
+                  <span><strong>钉钉扫码</strong><small>打开钉钉扫一扫</small></span>
+                </div>
+              </div>
+              <div class="login-preview">
+                <span class="preview-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="8.3" r="3.2"/><path d="M5.5 19c.6-3.4 2.8-5.2 6.5-5.2s5.9 1.8 6.5 5.2"/></svg>
+                </span>
+                <div class="preview-copy">
+                  <strong>已登录并最小化至后台</strong>
+                  <span>保持客户端运行，即可访问 BOSS 管理后台</span>
+                </div>
+                <span class="preview-check" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.5 3.5 7.5-8"/></svg>
+                </span>
+              </div>
+              <div class="client-state-list" aria-label="登录后的客户端状态">
+                <div class="client-state-row">
+                  <span class="client-state-dot on" aria-hidden="true"></span>
+                  <div><strong>客户端运行中</strong><span>最小化窗口，保持 aTrust 在后台持续运行</span></div>
+                </div>
+                <div class="client-state-row">
+                  <span class="client-state-dot on" aria-hidden="true"></span>
+                  <div><strong>网络通道已就绪</strong><span>安全客户端保持登录后，再访问管理后台</span></div>
+                </div>
+                <div class="client-state-row muted">
+                  <span class="client-state-dot" aria-hidden="true"></span>
+                  <div><strong>不要点击退出登录</strong><span>客户端登出后，管理后台将无法访问</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-tip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5"/><path d="M12 7.5h.01"/></svg>
+          <span>请勿退出客户端；最小化至后台即可。</span>
+        </div>
+      </article>
+
+      <article class="step-card" aria-labelledby="step-3-title">
+        <header class="card-head">
+          <span class="step-index" aria-hidden="true">03</span>
+          <div class="card-heading">
+            <span class="step-tag">验证并访问</span>
+            <h2 id="step-3-title">访问渠道版 BOSS 管理后台</h2>
+          </div>
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="M5 9h14"/><path d="M9 13h6"/><path d="M9 16h4"/></svg>
+          </span>
+        </header>
+
+        <p class="lead">确认 aTrust 处于登录状态后，再打开渠道版 BOSS 管理后台入口。</p>
+
+        <div class="visual-panel access-panel">
+          <div class="panel-label">
+            <span>访问规则</span>
+            <span class="mini-note">先登录，后访问</span>
+          </div>
+          <div class="boss-frame" aria-label="渠道版 BOSS 访问示意">
+            <div class="boss-top">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="boss-url">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>
+                adminboss2027.shanhs.com
+              </span>
+              <span class="secure-tag">已连接</span>
+            </div>
+            <div class="boss-body">
+              <div class="boss-hero">
+                <span class="boss-mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 5.5h7.2a3.2 3.2 0 0 1 1.6 5.9 3.5 3.5 0 0 1-1.8 7.1H6v-13Z"/><path d="M6 11.7h7.6"/><path d="M9.5 5.5v13"/></svg>
+                </span>
+                <div class="boss-title">
+                  <strong>BOSS</strong>
+                  <span>渠道版管理后台</span>
+                </div>
+                <span class="boss-connected" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.5 3.5 7.5-8"/></svg>
+                </span>
+              </div>
+              <div class="rule-list">
+                <div class="rule-item ok">
+                  <span class="rule-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.5 3.5 7.5-8"/></svg>
+                  </span>
+                  <span class="rule-copy"><strong>客户端已登录</strong><span>可访问 BOSS 管理后台或渠道版后台</span></span>
+                  <span class="rule-state">可访问</span>
+                </div>
+                <div class="rule-item no">
+                  <span class="rule-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="m17 7-10 10"/></svg>
+                  </span>
+                  <span class="rule-copy"><strong>客户端已登出</strong><span>管理后台将无法访问</span></span>
+                  <span class="rule-state">不可访问</span>
+                </div>
+              </div>
+              <div class="action-example">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h8"/><path d="m13 8 4 4-4 4"/><path d="M4.5 5.5h15v13h-15z"/></svg>
+                <span>访问前，请确认客户端已登录且处于运行状态。</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="url-box">
+          <div class="url-head">
+            <span>渠道版 BOSS 访问地址</span>
+            <span class="official-chip">管理后台入口</span>
+          </div>
+          <div class="url-row">
+            <code title="https://adminboss2027.shanhs.com/new-boss/channel">https://adminboss2027.shanhs.com/<wbr>new-boss/channel</code>
+            <button class="copy-btn" type="button" data-copy="https://adminboss2027.shanhs.com/new-boss/channel" data-copy-label="渠道版 BOSS 地址" aria-label="复制渠道版 BOSS 访问地址">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              复制
+            </button>
+          </div>
+        </div>
+
+        <button class="primary-copy" type="button" data-copy="https://adminboss2027.shanhs.com/new-boss/channel" data-copy-label="渠道版 BOSS 地址">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h8"/><path d="m13 8 4 4-4 4"/><path d="M4.5 5.5h15v13h-15z"/></svg>
+          复制渠道版 BOSS 地址
+        </button>
+
+        <div class="card-tip">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5"/><path d="M12 7.5h.01"/></svg>
+          <span>访问前请保持 aTrust 客户端处于登录状态。</span>
+        </div>
+      </article>
+    </main>
+
+    <section class="checklist-bar" aria-labelledby="check-title">
+      <div class="check-intro">
+        <span class="check-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="m8.5 12.2 2.2 2.2 4.8-5"/></svg>
+        </span>
+        <div>
+          <h2 id="check-title">访问前自检</h2>
+          <p>逐项确认，确保升级后可顺利进入后台。</p>
+        </div>
+      </div>
+
+      <div class="check-items" role="group" aria-label="访问前自检项">
+        <label class="check-item">
+          <input type="checkbox" data-check="installed">
+          <span class="check-box" aria-hidden="true"></span>
+          <span>aTrust 已安装</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-check="logged-in">
+          <span class="check-box" aria-hidden="true"></span>
+          <span>已登录并最小化至后台</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" data-check="ready">
+          <span class="check-box" aria-hidden="true"></span>
+          <span>保持登录后访问后台</span>
+        </label>
+      </div>
+
+      <div class="check-progress">
+        <div class="progress-head">
+          <span id="progress-text">0 / 3 项已完成</span>
+          <button id="reset-checks" type="button">重置</button>
+        </div>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="progress-note" id="check-status" aria-live="polite">完成自检后即可开始访问</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/guide.js"></script>
+</body>
+</html>
