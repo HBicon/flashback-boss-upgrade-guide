@@ -1,6 +1,12 @@
 # 闪回 BOSS 系统升级指引（PC 单屏版）
 
-将 `闪回BOSS系统升级指引.pptx` 的 4 页内容重组为 PC 端单屏操作页，适合在电脑或大屏上直接打开，一屏完成 reading 与操作。
+将 `闪回BOSS系统升级指引.pptx` 的 4 页内容重组为 PC 端单屏操作页，适合在电脑或大屏上直接打开，一屏完成阅读与操作。
+
+## 访问地址
+
+- 公网评审站：<https://hbicon.github.io/flashback-boss-upgrade-guide/>
+- GitHub 仓库：<https://github.com/HBicon/flashback-boss-upgrade-guide>
+- 本地预览：<http://127.0.0.1:4173/>
 
 ## 内容结构
 
