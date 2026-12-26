@@ -52,4 +52,12 @@
       showToast(copied ? `已复制${label}` : "复制失败，请长按或手动选择地址复制");
     });
   });
+
+  document.querySelectorAll("[data-open-url]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("[data-copy], a[href]")) return;
+      const url = card.getAttribute("data-open-url");
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
+    });
+  });
 })();

@@ -1034,6 +1034,49 @@ svg {
   white-space: nowrap;
 }
 
+.clickable-url {
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.clickable-url:hover {
+  box-shadow: 0 12px 25px rgba(11, 76, 70, 0.22);
+  transform: translateY(-1px);
+}
+
+.jump-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  flex: 0 0 auto;
+  color: #bdf2e9;
+  font-size: 9px;
+  font-weight: 750;
+  line-height: 1.2;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.jump-chip svg {
+  width: 10px;
+  height: 10px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.jump-chip:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.21);
+}
+
 .url-row {
   display: flex;
   align-items: center;
@@ -1127,7 +1170,8 @@ svg {
 
 .copy-btn:focus-visible,
 .primary-copy:focus-visible,
-.url-link:focus-visible {
+.url-link:focus-visible,
+.jump-chip:focus-visible {
   outline: 3px solid #85e2d4;
   outline-offset: 2px;
 }
