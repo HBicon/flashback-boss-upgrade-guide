@@ -29,7 +29,7 @@
           aTrust 安全接入
         </span>
         <span class="meta-stat"><strong>3</strong><span>步完成</span></span>
-        <span class="meta-stat"><strong>2</strong><span>种登录方式</span></span>
+        <span class="meta-stat"><strong>1</strong><span>种登录方式</span></span>
       </div>
     </header>
 
@@ -138,12 +138,12 @@
           </span>
         </header>
 
-        <p class="lead">支持短信、钉钉扫码两种登录方式。登录后，将客户端最小化保持在后台。</p>
+        <p class="lead">使用短信验证码完成登录。登录后，将客户端最小化保持在后台。</p>
 
         <div class="visual-panel login-panel">
           <div class="panel-label">
-            <span>登录方式</span>
-            <span class="mini-note">二选一</span>
+            <span>短信验证</span>
+            <span class="mini-note">手机号 + 验证码</span>
           </div>
           <div class="atrust-frame" aria-label="aTrust 登录与后台运行示意">
             <div class="atrust-top">
@@ -152,18 +152,20 @@
               <span class="window-status"><i></i>已登录</span>
             </div>
             <div class="atrust-body">
-              <div class="mode-grid">
-                <div class="mode-item">
+              <div class="mode-grid single-mode">
+                <div class="mode-item sms-mode">
                   <span class="mode-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="M5 5.5h14a1.5 1.5 0 0 1 1.5 1.5v8.2A1.5 1.5 0 0 1 19 16.7h-7.5L7 20v-3.3H5a1.5 1.5 0 0 1-1.5-1.5V7A1.5 1.5 0 0 1 5 5.5Z"/><path d="M8 9.5h8"/><path d="M8 12.7h5.2"/></svg>
                   </span>
-                  <span><strong>短信登录</strong><small>手机号 + 验证码</small></span>
-                </div>
-                <div class="mode-item">
-                  <span class="mode-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M4.2 4.2h6v6h-6z"/><path d="M13.8 4.2h6v6h-6z"/><path d="M4.2 13.8h6v6h-6z"/><path d="M14 14h2.2v2.2H14z"/><path d="M17.6 14H20v2.2h-2.4z"/><path d="M14 17.6h2.2V20H14z"/><path d="M17.6 17.6H20V20h-2.4z"/></svg>
+                  <span class="sms-copy">
+                    <strong>短信验证码登录</strong>
+                    <small>输入手机号并填写短信验证码完成登录</small>
                   </span>
-                  <span><strong>钉钉扫码</strong><small>打开钉钉扫一扫</small></span>
+                  <span class="sms-flow" aria-hidden="true">
+                    <span>手机号</span>
+                    <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m14 7 5 5-5 5"/></svg>
+                    <span>验证码</span>
+                  </span>
                 </div>
               </div>
               <div class="login-preview">
