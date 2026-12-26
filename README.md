@@ -4,6 +4,7 @@
 
 ## 访问地址
 
+- Shanhs Docs 公开访问：<https://privatedocs.shs.ink/huangzhong/a_o3X6x9eF1Q7VDEB/5UjhYaY6GupUpT/>
 - 公网评审站：<https://hbicon.github.io/flashback-boss-upgrade-guide/>
 - GitHub 仓库：<https://github.com/HBicon/flashback-boss-upgrade-guide>
 - 本地预览：<http://127.0.0.1:4173/>
